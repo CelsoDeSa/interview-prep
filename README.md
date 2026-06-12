@@ -1,6 +1,6 @@
 <img width="2560" height="1080" alt="image" src="https://github.com/user-attachments/assets/e54af98a-9e83-4bfe-8fb1-0294e73418f9" />
 
-Listen to [Free Focus Music](https://celso.is/adhd) in my personal site.
+Listen to [Free Focus Music](https://celso.is/adhd) on my personal site.
 
 # Interview Prep
 
